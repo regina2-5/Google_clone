@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: white;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.icon-haut-droit {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  display: flex;
+  gap: 17px;
+  font-size: 27px;
+}
+.icon-haut {
+  color: rgb(83, 81, 81);
+}
+.icon-haut1 {
+  margin-top: 5px;
+  color: rgb(83, 81, 81);
+  text-decoration: none;
+  font-size: 16px;
+}
+.icon-haut1:hover {
+  text-decoration: underline;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.logo span {
+  font-size: 70px;
+  margin-bottom: 30px;
+}
+
+.bleu {
+  color: blue;
+}
+
+.rouge {
+  color: red;
+}
+
+.orange {
+  color: orange;
+}
+
+.vert {
+  color: green;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 24px;
+  padding: 15px 15px;
+  width: 150%;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.search-box i {
+  color: #171718;
+  font-size: 18px;
+  margin: 10px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.boutons {
+  display: flex;
+  gap: 10px;
+}
+
+.boutons button {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  background: #f8f9fa;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.boutons button:hover {
+  border: 1px solid #c6c6c6;
+}
+
+footer {
+  width: 100%;
+  background: #f2f2f2;
+  font-size: 14px;
+  color: #292b2c;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-top: 1px solid #ddd;
+}
+
+.debut-footer {
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #292b2c;
+  text-decoration: none;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-links .left {
+  display: flex;
+  flex-wrap: wrap;
+}
+.footer-links .right {
+  display: flex;
+  flex-wrap: wrap;
+}
